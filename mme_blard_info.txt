@@ -1,0 +1,37 @@
+Fiche praticienne Mme Blard (mock data)
+--------------------------------------
+- Spécialité : kinésithérapeute.
+- Adresse : 5 Rue des Ruelles 91300 Massy. RER B / Tram T12 Massy-Palaiseau. Téléconsultation possibles
+- Téléphone : utiliser le numéro entrant de l’appelant (le cabinet rappelle).
+- Contact (telephone) : 06 65 30 83 37
+- Horaires : lundi-vendredi 08:00-12:00 et 13:00-19:00 ; samedi 08:00-12:00.
+
+Prend en charge (ok)
+- Périnée post-partum (urgence interne cat. 2).
+- Périnée hors post-partum (cat. 3).
+- Kiné respiratoire (adultes/enfants) hors urgence vitale.
+- Rééducation motrice membre inférieur, rachis, posture, lombalgies, entorses.
+- Suivi post-opératoire (hors membre supérieur) selon ordonnance.
+
+Ne prend pas en charge (refus)
+- Main / coude / épaule.
+- Rééducation membre supérieur (épaule / coude / poignet / main).
+- Éducation maxillo-faciale.
+- Rééducation vestibulaire / vertiges.
+- Toute urgence vitale (orienter SAMU/15).
+
+Consignes urgence respiratoire (cat. 1 interne)
+- Apporter carte Vitale, ordonnance, carnet de santé si enfant.
+- Ne pas boire/manger 2h avant la séance (3h si RGO).
+
+Modalités pratiques
+- Carte Vitale acceptée, mutuelle selon convention ; paiement CB/espèces/chèque.
+- Rendez-vous : créneaux proposés seulement si urgence interne 1 ou 2, puis confirmés par Mme Blard.
+- Prévenir en cas de retard ou annulation ; pour replanifier, laisser disponibilités larges.
+
+Notes diverses
+- Ascenseur disponible ; accès PMR par rampe sur demande.
+- Garder un moyen de contact (téléphone ou email) et nom prenom pour tout suivi.
+
+Note de Mme. Blard:
+- Spécialisée en pédiatrie et périnéologie, je prends en charge les nourrissons, les enfants (troubles orthopédique, maladie rare, tête plate, oralité, retard moteur...), les femmes (rééducation post-partum, périnée, endométriose…). N’hésitez pas à me contacter même hors de ces spécialités : si les compétences et les conditions le permettent, je serai heureuse de vous accompagner.

@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+websockets>=12.0
+twilio
+python-dotenv
+pandas
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
